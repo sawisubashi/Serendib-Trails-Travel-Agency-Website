@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="4styles.css">
+    <title>Travel Enquiry</title>
+</head>
+
+<body>
+    <div class="container">
+        <nav>
+            <div class="nav__logo">
+                <img src="Assests/logo.png" alt="logo" />
+            </div>
+            <ul class="nav__links">
+                <li class="link"><a href="index.html">Home</a></li>
+                <li class="link"><a href="about.html">About us</a></li>
+                <li class="link"><a href="packages.html">Packages</a></li>
+                <li class="link"><a href="destination.html">Destinations</a></li>
+                <li class="link"><a href="enquiry.html">Enquiry</a></li>
+            </ul>
+            <div class="search">
+                <input type="text" placeholder="Search" />
+                <span><i class="ri-search-line"></i></span>
+            </div>
+        </nav>
+
+        <section class="enquiry">
+            <h2>Contact Us for More Information</h2>
+            <form class="enquiry-form" action="enquiry.php" method="POST">
+
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Your full name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="Your email address" required>
+
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="Your phone number" required>
+
+                <label for="package">Preferred Package</label>
+                <select id="package" name="package" required>
+                    <option value="">Select a package</option>
+                    <option value="adventure">Adventure Tour</option>
+                    <option value="cultural">Cultural Tour</option>
+                    <option value="beach">Beach Getaway</option>
+                    <option value="wildlife">Wildlife Safari</option>
+                </select>
+
+                <label for="message">Message or Special Requests</label>
+                <textarea id="message" name="message" rows="4"
+                    placeholder="Enter any special requests or questions"></textarea>
+
+                <button type="submit">Submit Enquiry</button>
+            </form>
+        </section>
+</body>
+
+</html>

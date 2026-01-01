@@ -1,0 +1,138 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap");
+
+:root {
+    --primary-color: #00605f;
+    --secondary-color: #017479;
+    --text-dark: #0f172a;
+    --text-light: #94a3b8;
+    --white: #ffffff;
+    --max-width: 1400px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+    background: linear-gradient(to right,
+            rgba(2, 82, 89, 0.9),
+            rgba(255, 255, 255, 0)),
+        url("Assests/bg4.jpg");
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.container {
+    max-width: var(--max-width);
+    min-height: 100vh;
+    margin: auto;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.nav__logo img {
+    max-width: 70px;
+}
+
+.nav__links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.link a {
+    text-decoration: none;
+    font-weight: 600;
+    color: var(--white);
+}
+
+.search {
+    width: 100%;
+    max-width: 300px;
+    padding: 0.5rem 1rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background-color: var(--white);
+    border-radius: 2rem;
+    transition: 0.3s;
+}
+
+.search input {
+    width: 100%;
+    font-size: 1rem;
+    color: var(--primary-color);
+    outline: none;
+    border: none;
+}
+
+.search input::placeholder {
+    color: var(--secondary-color);
+}
+
+.search span {
+    font-size: 1.5rem;
+    color: var(--primary-color);
+}
+
+.about-section h2 {
+    font-size: 30px;
+    font-weight: 800;
+    color: var(--white);
+    padding-top: 30px;
+}
+
+.about-section p {
+    font-size: 20px;
+    color: var(--white);
+    padding-top: 20px;
+}
+
+.about-section h3 {
+    padding-top: 30px;
+    font-size: 25px;
+    font-weight: 800;
+    color: var(--white);
+}
+
+.about-section ul {
+    float: left;
+    color: var(--white);
+}
+
+.about-section ul li {
+    padding-top: 20px;
+    list-style: none;
+}
+
+.contact-info {
+    border: 1px solid;
+    color: var(--white);
+    background-color: #0f172a9c;
+    padding-left: 10px;
+}
+
+.contact h3 {
+    text-align: center;
+    color: var(--white);
+}
+
+.contact-info p {
+    display: inline-block;
+    padding: 10px;
+    margin-left: 100px;
+    margin-right: 50px;
+}
